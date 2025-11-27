@@ -1,0 +1,9 @@
+.bottle{
+    border: 2px solid seagreen;
+    margin: 20px;
+    padding: 24px;
+    border-radius: 16px;
+}
+.bottle img{
+    width: 500px;
+}

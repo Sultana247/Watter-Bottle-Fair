@@ -1,0 +1,16 @@
+.bottles-container{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+.cart-img{
+    width: 100px;
+    margin: 15px;
+    gap: 24px;
+  
+}
+.cart-element{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
